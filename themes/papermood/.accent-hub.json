@@ -1,7 +1,7 @@
 {
   "kind": "theme",
   "name": "papermood",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "accentx",
   "pricing_model": "free",
   "purchase_url": null,
@@ -73,6 +73,6 @@
     "templates/search.html.jinja": "24c5e66b2bd112a76773eafaa0256ad3f0df4ad3cf018b9f942cbd03e676a8bf",
     "templates/tag.html.jinja": "4cc5ac89455597d5e05fdc2b1ab871fca4cd7ac0399593b564f87d5a06302042",
     "templates/tags.html.jinja": "2ac6adb2f30e7e53c57465001597349f2093489d9194992ae2e78395b999b095",
-    "theme.yaml": "4f82f5c37acab1be98a0e4807702c32e96f0a5f3f5f2087945df679fa9100734"
+    "theme.yaml": "d53b5041c417f50f818ea37305902c37d540ecd8671a834f4e2538e264ab4fc1"
   }
 }

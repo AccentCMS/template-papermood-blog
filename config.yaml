@@ -11,6 +11,8 @@ theme:
 
 site:
   name: "My Blog"
+  # The time zone of the dates, for example Europe/Zurich.
+  timezone: UTC
   description: "A blog built with Accent CMS and the Papermood theme."
   # Set this to your site's public URL before you deploy; feeds and
   # social tags use it for absolute links.
